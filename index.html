@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ترينزا للصيدليات</title>
+<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وزرار لحجز تجربة مجانية على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--font:"Changa";--ink:#16131F;--mut:#5C5868;--line:#E6E4EE;--ac:#220B97;--acd:#18077A}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 var(--font),"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header .in{max-width:1200px;margin-inline:auto;padding-inline:max(20px,4vw);display:flex;align-items:center;height:64px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.logo b{font-size:23px;font-weight:700;line-height:1}
+.logo span{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--ac);direction:ltr;line-height:1}
+header .btn{margin-inline-start:auto;height:42px;font-size:15px;padding-inline:18px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding-inline:28px;border-radius:12px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:17px;box-shadow:0 1px 2px #16131f26,0 6px 16px -8px #220b9799;transition:background .15s}
+.btn:hover{background:var(--acd)}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+
+/* sections */
+.sc{position:relative;overflow:hidden;background:var(--t,#fff);padding:clamp(64px,9vw,110px) max(16px,4vw) clamp(90px,12vw,150px);text-align:center}
+.lb{font-size:15px;font-weight:600;color:var(--ac)}
+.sc h2,.hero h1{font-size:clamp(30px,4.6vw,52px);line-height:1.2;font-weight:700;max-width:14em;margin:6px auto 0}
+.hero h1{font-size:clamp(34px,5.6vw,60px);margin-top:0}
+.hero .sm{margin-top:12px;color:var(--mut);font-size:18px}
+.hero .btn{margin-top:26px}
+
+/* the screen and what flies around it */
+.stg{position:relative;max-width:1000px;margin:clamp(36px,5vw,56px) auto 0;z-index:2}
+.stg.tall{max-width:460px}
+.stg.small{max-width:560px}
+.sm2{margin-top:10px;color:var(--mut);font-size:18px}
+.feat{padding:clamp(64px,9vw,110px) max(16px,4vw);text-align:center;background:#fff}
+.feat h2{font-size:clamp(30px,4.6vw,48px);line-height:1.2;font-weight:700}
+.feat ul{list-style:none;padding:0;margin:32px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.feat li{display:flex;align-items:center;gap:12px;text-align:start;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:clamp(18px,2vw,21px);font-weight:600}
+.feat li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:#E2F1E4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231E6B2E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.feat li.main{grid-column:1/-1;background:var(--ac);border-color:var(--ac);color:#fff;font-size:clamp(21px,2.6vw,28px);padding:22px 24px}
+.feat li.main::before{background-color:#fff}
+@media(max-width:700px){.feat ul{grid-template-columns:minmax(0,1fr)}}
+.shot{position:relative;z-index:2;border-radius:12px;overflow:hidden;border:1px solid #16131f1a;background:#fff;box-shadow:0 40px 70px -40px #16131f80;cursor:zoom-in;will-change:transform}
+.card{position:absolute;z-index:3;bottom:-7%;inset-inline-start:-4%;width:36%;background:#fff;border-radius:12px;padding:8px;box-shadow:0 24px 40px -18px #16131f80;will-change:transform;cursor:zoom-in}
+.card img{border-radius:6px}
+.fl{position:absolute;z-index:1;pointer-events:none;will-change:transform}
+.fl svg{display:block;width:100%;height:auto}
+.hero .stg{perspective:1400px}
+.hero .shot{transform-origin:50% 0}
+@media(max-width:700px){.card{width:56%;bottom:-12%;inset-inline-start:-2%}.stg{margin-inline:-4px}}
+
+.final{background:var(--ac);color:#fff;text-align:center;padding:clamp(64px,9vw,110px) 20px}
+.final h2{font-size:clamp(32px,5vw,52px);line-height:1.2;font-weight:700}
+.final p{color:#ffffffcc;margin-top:10px;font-size:18px}
+.final .btn{background:#fff;color:var(--ac);margin-top:28px;box-shadow:0 10px 24px -12px #0008}
+.final .btn:hover{background:#F1EFFC}
+.final .wa2{font-size:15.5px}
+.final .wa2 a{color:#fff;font-weight:600}
+footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+.bar{position:fixed;z-index:40;inset-inline:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);transform:translateY(110%);transition:transform .2s}
+.bar.in{transform:none}
+.bar .btn{width:100%}
+@media(min-width:701px){.bar{display:none}}
+@media(max-width:700px){header .btn{display:none}}
+
+.ov{position:fixed;inset:0;z-index:60;background:#16131fe6;display:none;overflow:auto;padding:56px 12px 24px}
+.ov.open{display:block}
+.ov img{width:auto;max-width:none;min-width:100%;margin-inline:auto;border-radius:8px}
+@media(min-width:701px){.ov img{max-width:100%;min-width:0}}
+.ov button{position:fixed;top:10px;inset-inline-end:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:600 22px/1 sans-serif;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.bar{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></symbol>
+  <symbol id="cap" viewBox="0 0 120 50"><rect x="2" y="4" width="116" height="42" rx="21" fill="#fff" stroke="#0000001a" stroke-width="2"/><path d="M60 4h37a21 21 0 0 1 0 42H60z" fill="#E4573D"/></symbol>
+  <symbol id="cap2" viewBox="0 0 120 50"><rect x="2" y="4" width="116" height="42" rx="21" fill="#fff" stroke="#0000001a" stroke-width="2"/><path d="M60 4h37a21 21 0 0 1 0 42H60z" fill="#2E7DBB"/></symbol>
+  <symbol id="tab" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" fill="#fff" stroke="#0000001a" stroke-width="2"/><path d="M12 30h36" stroke="#00000026" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="blister" viewBox="0 0 140 80"><rect x="2" y="2" width="136" height="76" rx="10" fill="#E9ECEF" stroke="#C9CED3" stroke-width="2"/><g fill="#fff" stroke="#C9CED3" stroke-width="2"><ellipse cx="28" cy="24" rx="15" ry="11"/><ellipse cx="70" cy="24" rx="15" ry="11"/><ellipse cx="112" cy="24" rx="15" ry="11"/><ellipse cx="28" cy="56" rx="15" ry="11"/><ellipse cx="70" cy="56" rx="15" ry="11"/><ellipse cx="112" cy="56" rx="15" ry="11"/></g></symbol>
+  <symbol id="coin" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#E8B64A"/><circle cx="30" cy="30" r="20" fill="none" stroke="#C48E22" stroke-width="3"/></symbol>
+  <symbol id="box" viewBox="0 0 120 90"><path d="M10 20l50-14 50 14v56l-50 12-50-12z" fill="#fff" stroke="#0000001a" stroke-width="2"/><path d="M60 34v54M10 20l50 14 50-14" stroke="#0000001a" stroke-width="2" fill="none"/><rect x="18" y="44" width="30" height="8" rx="3" fill="#220B97"/></symbol>
+  <symbol id="check" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#fff" stroke="#0000001a" stroke-width="2"/><path d="M18 31l8 8 16-18" fill="none" stroke="#1E6B2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="rcpt" viewBox="0 0 80 120"><path d="M4 4h72v104l-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6z" fill="#fff" stroke="#0000001a" stroke-width="2"/><g fill="#DADDE0"><rect x="14" y="18" width="40" height="6" rx="3"/><rect x="14" y="32" width="52" height="5" rx="2.5"/><rect x="14" y="43" width="46" height="5" rx="2.5"/></g><rect x="14" y="72" width="52" height="9" rx="3" fill="#16131F"/></symbol>
+ </defs>
+</svg>
+
+<header><div class="in">
+ <a class="logo" href="#top" id="logo"><b>ترينزا</b><span>TRENZA</span></a>
+ <a class="btn wa" href="#final">احجز تجربة مجانية</a>
+</div></header>
+
+<main id="top">
+ <section class="sc hero" id="hero" style="--t:#F5F4FA">
+  <h1>صيدليتك كلها في برنامج واحد</h1>
+  <p class="sm">أونلاين وأوفلاين · بالإيجار الشهري</p>
+  <a class="btn wa" href="#final" id="heroGo"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a>
+  <div class="stg" data-k="hero">
+   <figure class="shot" style="margin:0"><img src="shots/p/hero.webp" width="1600" height="1133" alt="لوحة التحكم في ترينزا" fetchpriority="high"></figure>
+  </div>
+ </section>
+ <div id="scs"></div>
+ <section class="feat"><h2>أهم مميزات ترينزا</h2>
+  <ul>
+   <li class="main">فروقات أسعار الدواء تحت عينك</li>
+   <li>السعر الصح للعلبة والشريط والقرص</li>
+   <li>مكسبك الشهري الحقيقي</li>
+   <li>أوامر شرا أوتوماتيك لو حبيت</li>
+   <li>الطلبية تتبعت للمورد</li>
+   <li>تحويل بين المخازن وفروع السلسلة</li>
+  </ul>
+ </section>
+ <section class="sc" style="--t:#F5F4FA"><p class="lb">من أي مكان</p><h2>تابع صيدليتك من بيتك</h2><p class="sm2">شوف وابحث واسأل عن أي حاجة من موبايلك.</p>
+  <div class="stg small" data-d="1">
+   <span class="fl" data-k="1" style="left:-10%;top:10%;width:14%"><svg viewBox="0 0 120 90"><use href="#coin"/></svg></span>
+   <span class="fl" data-k="-1.2" style="left:100%;top:60%;width:18%"><svg viewBox="0 0 120 90"><use href="#cap"/></svg></span>
+   <figure class="shot" style="margin:0"><img src="shots/p/kpis.webp" width="1000" height="574" alt="أرقام صيدليتك في ترينزا: مبيعات اليوم والشهر وصافي الربح ورصيد الخزنة" loading="lazy" decoding="async"></figure>
+  </div>
+ </section>
+ <section class="final" id="final">
+  <h2>جرّبه ببلاش في صيدليتك</h2>
+  <p>أونلاين وأوفلاين · اشتراك شهري</p>
+  <a class="btn wa" href="#final"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a>
+ </section>
+</main>
+<footer><span>ترينزا TRENZA</span><span>الشاشات من ترينزا نفسه، على صيدلية تجريبية.</span></footer>
+
+<div class="bar" id="bar"><a class="btn wa" href="#final"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a></div>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="الشاشة مكبّرة"><button id="ovx" aria-label="اقفل">×</button><img id="ovi" alt=""></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* one short title per screen. card = a close-up that flies in beside it. fl = pills around it: symbol, side %, top %, width %, speed */
+const S=[
+ {t:'#F3ECF4',lb:'تقارير الأرباح',h:'تعرف كسبت كام من كل صنف',img:'p/profit-report',w:1600,hh:772,card:'p/profit-card',cw:700,ch:201,fl:[['coin',-6,20,8,-1],['coin',96,14,6,1.2],['coin',93,80,7,-.9]]},
+ {t:'#FBEEE6',lb:'البيع',h:'فاتورة في ثواني',img:'p/sale',w:1600,hh:537,card:'sale-label',cw:620,ch:197,fl:[['cap',-6,8,11,1],['coin',96,20,6,-1],['tab',92,78,6,1.4]]},
+ {t:'#FBF4DC',lb:'الصلاحية',h:'اللي قرّب ينتهي بيبان بدري',img:'p/expiry',w:1600,hh:526,card:'expiry-alert',cw:620,ch:75,fl:[['blister',-8,70,15,-1],['cap2',94,10,10,1.2],['box',95,72,11,-.8]]},
+ {t:'#EAF0F8',lb:'الشيفتات',h:'الدرج مظبوط كل شيفت',img:'p/shifts',w:1600,hh:463,card:'accounts-shift',cw:700,ch:443,fl:[['coin',-4,12,7,1],['coin',95,30,5,-1.3],['rcpt',93,74,7,1]]},
+ {t:'#EAF2E8',lb:'الجرد',h:'العجز والزيادة بالجنيه',img:'p/count',w:1600,hh:640,card:'count-sum',cw:600,ch:68,fl:[['check',-5,14,7,1],['box',94,12,12,-1],['check',94,78,6,1.3]]},
+ {t:'#F1EFE6',lb:'المشتريات',h:'أوامر شرا أوتوماتيك، وتتبعت للمورد',img:'p/orders',w:1600,hh:440,card:'p/orders-card',cw:700,ch:111,fl:[['box',-6,14,12,1],['rcpt',95,18,7,-1.2],['cap2',93,76,10,1]]},
+ {t:'#FBEDEB',lb:'الموظفين',h:'كل موظف يشوف اللي يخصه بس',img:'p/perms',w:1325,hh:1411,tall:1,fl:[['check',-30,18,16,1],['tab',118,30,12,-1],['cap',120,74,22,1.2]]}
+];
+$('scs').innerHTML=S.map((s,i)=>'<section class="sc" style="--t:'+s.t+'"><p class="lb">'+esc(s.lb)+'</p><h2>'+esc(s.h)+'</h2>'+
+ '<div class="stg'+(s.tall?' tall':'')+'" data-d="'+(i%2?1:-1)+'">'+
+ s.fl.map(([sym,x,y,w,k])=>'<span class="fl" data-k="'+k+'" style="left:'+x+'%;top:'+y+'%;width:'+w+'%"><svg viewBox="0 0 120 90"><use href="#'+sym+'"/></svg></span>').join('')+
+ '<figure class="shot" style="margin:0"><img src="shots/'+s.img+'.webp" width="'+s.w+'" height="'+s.hh+'" alt="'+esc(s.lb+': '+s.h)+'" loading="lazy" decoding="async"></figure>'+
+ (s.card?'<figure class="card" style="margin:0"><img src="shots/'+s.card+'.webp" width="'+s.cw+'" height="'+s.ch+'" alt="'+esc(s.lb)+' عن قرب" loading="lazy" decoding="async"></figure>':'')+
+ '</div></section>').join('');
+
+/* WhatsApp: the number in international form, digits only */
+const WA='201008307823',msg='أهلًا، عايز أحجز تجربة مجانية لترينزا لصيدليتي';
+document.querySelectorAll('a.wa').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener'});
+$('logo').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0})});
+
+/* the screens fly into place as you scroll: every move follows the scroll position, nothing switches on or off */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=x=>1-Math.pow(1-x,3);
+const stgs=[...document.querySelectorAll('.stg')].map(el=>({el,d:+el.dataset.d||0,hero:el.dataset.k==='hero',shot:el.querySelector('.shot'),card:el.querySelector('.card'),fl:[...el.querySelectorAll('.fl')].map(f=>({f,k:+f.dataset.k}))}));
+function frame(){const vh=innerHeight,vw=innerWidth;
+ for(const s of stgs){const r=s.el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)continue;
+  if(still){s.shot.style.transform='';continue}
+  if(s.hero){const e=ease(clamp(scrollY/(vh*.55),0,1));
+   s.shot.style.transform='rotateX('+((1-e)*24).toFixed(2)+'deg) translate3d(0,'+((1-e)*30).toFixed(1)+'px,0) scale('+(.9+.1*e).toFixed(3)+')';continue}
+  const e=ease(clamp((vh-r.top)/(vh*.8),0,1)),q=clamp((vh-r.top)/(vh+r.height),0,1)-.5;
+  s.shot.style.transform='translate3d('+(s.d*(1-e)*Math.min(vw*.35,320)).toFixed(1)+'px,'+((1-e)*120).toFixed(1)+'px,0) rotate('+(s.d*(1-e)*-7).toFixed(2)+'deg) scale('+(.86+.14*e).toFixed(3)+')';
+  if(s.card){const c=ease(clamp((vh-r.top-vh*.12)/(vh*.75),0,1));
+   s.card.style.transform='translate3d('+(-s.d*(1-c)*Math.min(vw*.45,420)).toFixed(1)+'px,'+(q*-90).toFixed(1)+'px,0) rotate('+((1-c)*s.d*16-3).toFixed(2)+'deg)'}
+  s.fl.forEach(({f,k})=>{f.style.transform='translate3d(0,'+(q*-220*k).toFixed(1)+'px,0) rotate('+(q*80*k).toFixed(1)+'deg)'})}}
+let raf=0;const tick=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;frame()})};
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);frame();
+
+/* on phones the button bar shows once the hero button is out of view, and hides at the final band */
+const bar=$('bar');let heroOut=false,finIn=false;
+const set=()=>bar.classList.toggle('in',heroOut&&!finIn);
+new IntersectionObserver(es=>{heroOut=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;set()}).observe($('heroGo'));
+new IntersectionObserver(es=>{finIn=es[0].isIntersecting;set()}).observe($('final'));
+
+/* tap a screen to see it bigger */
+const ov=$('ov'),ovi=$('ovi');
+document.addEventListener('click',e=>{const f=e.target.closest('.shot,.card');if(!f)return;const im=f.querySelector('img');ovi.src=im.currentSrc||im.src;ovi.alt=im.alt;ov.classList.add('open');$('ovx').focus()});
+const close=()=>{ov.classList.remove('open');ovi.removeAttribute('src')};
+$('ovx').addEventListener('click',close);
+ov.addEventListener('click',e=>{if(e.target===ov)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))close()});
+}
+</script>
+</body>
+</html>
