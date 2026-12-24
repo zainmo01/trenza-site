@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ترينزا للصيدليات</title>
-<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وزرار لحجز تجربة مجانية على واتساب.">
+<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والمسح الذكي لفواتير الشرا، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وزرار لحجز تجربة مجانية على واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -114,7 +114,10 @@ footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex
  <div id="scs"></div>
  <section class="feat"><h2>أهم مميزات ترينزا</h2>
   <ul>
-   <li class="main">فروقات أسعار الدواء تحت عينك</li>
+   <li class="main">فروقات أسعار الدواء ورأس المال محسوبين بالظبط</li>
+   <li>صوّر فاتورة الشرا وتنزل أوتوماتيك</li>
+   <li>الصنف الجديد بيتعمل أوتوماتيك</li>
+   <li>مساعد ذكي جوه البرنامج</li>
    <li>السعر الصح للعلبة والشريط والقرص</li>
    <li>مكسبك الشهري الحقيقي</li>
    <li>أوامر شرا أوتوماتيك لو حبيت</li>
@@ -147,7 +150,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* one short title per screen. card = a close-up that flies in beside it. fl = pills around it: symbol, side %, top %, width %, speed */
 const S=[
- {t:'#F3ECF4',lb:'تقارير الأرباح',h:'تعرف كسبت كام من كل صنف',img:'p/profit-report',w:1600,hh:772,card:'p/profit-card',cw:700,ch:201,fl:[['coin',-6,20,8,-1],['coin',96,14,6,1.2],['coin',93,80,7,-.9]]},
+ {t:'#F3ECF4',lb:'تقارير الأرباح',h:'مكسبك ورأس مالك بالظبط',img:'p/profit-report',w:1600,hh:772,card:'p/profit-card',cw:700,ch:201,fl:[['coin',-6,20,8,-1],['coin',96,14,6,1.2],['coin',93,80,7,-.9]]},
+ {t:'#EEF3EE',lb:'المسح الذكي',h:'صوّر فاتورة الشرا، وتنزل لوحدها',img:'p/scan',w:1600,hh:880,card:'p/scan-card',cw:480,ch:130,fl:[['rcpt',-6,16,8,1],['box',95,20,11,-1.1],['cap',93,78,10,1]]},
  {t:'#FBEEE6',lb:'البيع',h:'فاتورة في ثواني',img:'p/sale',w:1600,hh:537,card:'sale-label',cw:620,ch:197,fl:[['cap',-6,8,11,1],['coin',96,20,6,-1],['tab',92,78,6,1.4]]},
  {t:'#FBF4DC',lb:'الصلاحية',h:'اللي قرّب ينتهي بيبان بدري',img:'p/expiry',w:1600,hh:526,card:'expiry-alert',cw:620,ch:75,fl:[['blister',-8,70,15,-1],['cap2',94,10,10,1.2],['box',95,72,11,-.8]]},
  {t:'#EAF0F8',lb:'الشيفتات',h:'الدرج مظبوط كل شيفت',img:'p/shifts',w:1600,hh:463,card:'accounts-shift',cw:700,ch:443,fl:[['coin',-4,12,7,1],['coin',95,30,5,-1.3],['rcpt',93,74,7,1]]},
