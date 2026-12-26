@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ترينزا للصيدليات</title>
-<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والمسح الذكي لفواتير الشرا، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وزرار لحجز تجربة مجانية على واتساب.">
+<meta name="description" content="برنامج إدارة صيدليات أونلاين وأوفلاين: بيع ومخزون وجرد وصلاحية وأرباح. جرّبه 14 يوم ببلاش من غير بطاقة، وبعدها 500 جنيه في الشهر.">
+<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والمسح الذكي لفواتير الشرا، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وخطوات البداية والسعر وأسئلة شائعة، وزرار يفتح حساب تجربة 14 يوم.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,6 +13,7 @@
 :root{color-scheme:light;--font:"Changa";--ink:#16131F;--mut:#5C5868;--line:#E6E4EE;--ac:#220B97;--acd:#18077A}
 :root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 var(--font),"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
 h1,h2,p{margin:0}
 a{color:inherit}
@@ -59,6 +61,15 @@ header .btn{margin-inline-start:auto;height:42px;font-size:15px;padding-inline:1
 .hero .shot{transform-origin:50% 0}
 @media(max-width:700px){.card{width:56%;bottom:-12%;inset-inline-start:-2%}.stg{margin-inline:-4px}}
 
+.steps,.price,.faq{padding:clamp(56px,8vw,96px) max(16px,4vw);text-align:center}
+.steps h2,.price h2,.faq h2{font-size:clamp(30px,4.6vw,48px);line-height:1.2;font-weight:700}
+.steps ol{list-style:none;padding:0;margin:32px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;text-align:start}
+.steps li{border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--mut)}.steps b{display:block;color:var(--ink);font-size:21px;font-weight:600}
+.price{background:#F1EFFC}.price div{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;max-width:680px;margin:32px auto 0}
+.price div p{background:#fff;border-radius:16px;padding:24px 16px}.price span{display:block;color:var(--mut)}.price strong{display:block;font-size:36px;line-height:1.4;color:var(--ac)}.price .ref{margin:22px auto 0;max-width:34em}
+.faq details{max-width:760px;margin:0 auto;border-bottom:1px solid var(--line);text-align:start}.faq h2{margin-bottom:22px}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:18px}.faq details p{padding-bottom:16px;color:var(--mut)}.faq .more{margin-top:26px}.faq .more a{color:var(--ac);font-weight:600}
+
 .final{background:var(--ac);color:#fff;text-align:center;padding:clamp(64px,9vw,110px) 20px}
 .final h2{font-size:clamp(32px,5vw,52px);line-height:1.2;font-weight:700}
 .final p{color:#ffffffcc;margin-top:10px;font-size:18px}
@@ -99,14 +110,14 @@ footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex
 
 <header><div class="in">
  <a class="logo" href="#top" id="logo"><b>ترينزا</b><span>TRENZA</span></a>
- <a class="btn wa" href="#final">احجز تجربة مجانية</a>
+ <a class="btn" href="https://mo-trenza.lovable.app/register" target="_blank" rel="noopener">ابدأ مجانًا</a>
 </div></header>
 
 <main id="top">
  <section class="sc hero" id="hero" style="--t:#F5F4FA">
   <h1>صيدليتك كلها في برنامج واحد</h1>
-  <p class="sm">أونلاين وأوفلاين · بالإيجار الشهري</p>
-  <a class="btn wa" href="#final" id="heroGo"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a>
+  <p class="sm">14 يوم ببلاش، من غير بطاقة. وبعدها 500 جنيه في الشهر.</p>
+  <a class="btn" href="https://mo-trenza.lovable.app/register" target="_blank" rel="noopener" id="heroGo">ابدأ التجربة دلوقتي</a>
   <div class="stg" data-k="hero">
    <figure class="shot" style="margin:0"><img src="shots/p/hero.webp" width="1600" height="1133" alt="لوحة التحكم في ترينزا" fetchpriority="high"></figure>
   </div>
@@ -132,15 +143,37 @@ footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex
    <figure class="shot" style="margin:0"><img src="shots/p/kpis.webp" width="1000" height="574" alt="أرقام صيدليتك في ترينزا: مبيعات اليوم والشهر وصافي الربح ورصيد الخزنة" loading="lazy" decoding="async"></figure>
   </div>
  </section>
+ <section class="steps" id="start"><h2>ابدأ لوحدك في 3 خطوات</h2>
+  <ol>
+   <li><b>اعمل حساب</b>باسم صيدليتك ورقم موبايلك. من غير بطاقة.</li>
+   <li><b>دخّل أصنافك</b>استورد ملف إكسل أو CSV، أو صوّر فاتورة شرا.</li>
+   <li><b>ابدأ بيع</b>طلّع أول فاتورة، وقفّل أول شيفت.</li>
+  </ol>
+ </section>
+ <section class="price" id="price"><h2>سعر واضح</h2>
+  <div>
+   <p><span>كل شهر</span><strong>500 جنيه</strong><span>أقل من 17 جنيه في اليوم</span></p>
+   <p><span>السنة كلها</span><strong>5000 جنيه</strong><span>بدل 6000</span></p>
+  </div>
+  <p class="ref">مشترك في ترينزا؟ رشّح زميلك: أول ما يدفع أول شهر، ليك شهر هدية وليه شهر هدية.</p>
+ </section>
+ <section class="faq" id="faq"><h2>أسئلة بتتسأل</h2>
+  <details><summary>لو النت قطع؟</summary><p>البيع بيكمل. ترينزا شغال أونلاين وأوفلاين.</p></details>
+  <details><summary>عندي برنامج تاني وبياناتي عليه</summary><p>فيه صفحة استيراد بتاخد ملفات إكسل و CSV. جرّبه جنب برنامجك الحالي قبل ما تقرر.</p></details>
+  <details><summary>الموظفين هيشوفوا مكسبي؟</summary><p>إنت بتحدد صلاحيات كل موظف، وكل واحد يشوف اللي يخصه بس.</p></details>
+  <details><summary>إيه اللي بيحصل بعد الـ 14 يوم؟</summary><p>لو عجبك، كلمنا على الواتساب نفعّل الاشتراك. لو معجبكش، مش مطلوب منك حاجة.</p></details>
+  <p class="more">اقرأ كمان: <a href="fatora.html">تسجيل فاتورة الشرا بالصورة</a> · <a href="gard.html">الجرد والعجز بالجنيه</a> · <a href="salahya.html">متابعة الصلاحية</a></p>
+ </section>
  <section class="final" id="final">
   <h2>جرّبه ببلاش في صيدليتك</h2>
-  <p>أونلاين وأوفلاين · اشتراك شهري</p>
-  <a class="btn wa" href="#final"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a>
+  <p>14 يوم كاملين، من غير بطاقة</p>
+  <a class="btn" href="https://mo-trenza.lovable.app/register" target="_blank" rel="noopener">ابدأ التجربة دلوقتي</a>
+  <p class="wa2">عندك سؤال؟ <a class="wa" href="#final">كلمنا على الواتساب</a></p>
  </section>
 </main>
 <footer><span>ترينزا TRENZA</span><span>الشاشات من ترينزا نفسه، على صيدلية تجريبية.</span></footer>
 
-<div class="bar" id="bar"><a class="btn wa" href="#final"><svg><use href="#wa"/></svg>احجز تجربة مجانية</a></div>
+<div class="bar" id="bar"><a class="btn" href="https://mo-trenza.lovable.app/register" target="_blank" rel="noopener">ابدأ مجانًا 14 يوم</a></div>
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="الشاشة مكبّرة"><button id="ovx" aria-label="اقفل">×</button><img id="ovi" alt=""></div>
 
 <script>
@@ -167,7 +200,7 @@ $('scs').innerHTML=S.map((s,i)=>'<section class="sc" style="--t:'+s.t+'"><p clas
  '</div></section>').join('');
 
 /* WhatsApp: the number in international form, digits only */
-const WA='201008307823',msg='أهلًا، عايز أحجز تجربة مجانية لترينزا لصيدليتي';
+const WA='201008307823',msg='أهلًا، عندي سؤال عن ترينزا لصيدليتي';
 document.querySelectorAll('a.wa').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener'});
 $('logo').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0})});
 
