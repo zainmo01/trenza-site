@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ترينزا للصيدليات</title>
-<meta name="description" content="برنامج إدارة صيدليات أونلاين وأوفلاين: بيع ومخزون وجرد وصلاحية وأرباح. جرّبه 14 يوم ببلاش من غير بطاقة، وبعدها 500 جنيه في الشهر.">
-<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والمسح الذكي لفواتير الشرا، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وخطوات البداية والسعر وأسئلة شائعة، وزرار يفتح حساب تجربة 14 يوم.">
+<meta name="description" content="برنامج إدارة صيدليات أونلاين وأوفلاين: بيع ومخزون وجرد وصلاحية وأرباح. جرّبه 14 يوم ببلاش من غير بطاقة، وبعدها اشتراك شهري أو سنوي.">
+<meta name="claude:search" content="صفحة منتج بالعربي لبرنامج إدارة صيدليات اسمه ترينزا (TRENZA)، أونلاين وأوفلاين وبالإيجار الشهري. سكرول عادي، ومعاه شاشات البرنامج الحقيقية بتطير وتدخل مكانها، وكروت صغيرة وحبوب بتتحرك حواليها. سبع شاشات بعنوان قصير لكل واحدة: تقارير الأرباح، والمسح الذكي لفواتير الشرا، والبيع، والصلاحية، والشيفتات، والجرد، وأوامر الشرا، والموظفين، وبعدها قايمة المميزات ومتابعة الصيدلية من البيت، وخطوات البداية والاشتراك وأسئلة شائعة، وزرار يفتح حساب تجربة 14 يوم.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -65,8 +65,8 @@ header .btn{margin-inline-start:auto;height:42px;font-size:15px;padding-inline:1
 .steps h2,.price h2,.faq h2{font-size:clamp(30px,4.6vw,48px);line-height:1.2;font-weight:700}
 .steps ol{list-style:none;padding:0;margin:32px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;text-align:start}
 .steps li{border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--mut)}.steps b{display:block;color:var(--ink);font-size:21px;font-weight:600}
-.price{background:#F1EFFC}.price div{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;max-width:680px;margin:32px auto 0}
-.price div p{background:#fff;border-radius:16px;padding:24px 16px}.price span{display:block;color:var(--mut)}.price strong{display:block;font-size:36px;line-height:1.4;color:var(--ac)}.price .ref{margin:22px auto 0;max-width:34em}
+.price{background:#F1EFFC}
+.price .ref{margin:22px auto 0;max-width:34em}
 .faq details{max-width:760px;margin:0 auto;border-bottom:1px solid var(--line);text-align:start}.faq h2{margin-bottom:22px}
 .faq summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:18px}.faq details p{padding-bottom:16px;color:var(--mut)}.faq .more{margin-top:26px}.faq .more a{color:var(--ac);font-weight:600}
 
@@ -116,7 +116,7 @@ footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex
 <main id="top">
  <section class="sc hero" id="hero" style="--t:#F5F4FA">
   <h1>صيدليتك كلها في برنامج واحد</h1>
-  <p class="sm">14 يوم ببلاش، من غير بطاقة. وبعدها 500 جنيه في الشهر.</p>
+  <p class="sm">14 يوم ببلاش، من غير بطاقة. وبعدها اشتراك شهري أو سنوي.</p>
   <a class="btn" href="https://reactamedicalgroup.com/trenza-trial" target="_blank" rel="noopener" id="heroGo">افتح حساب صيدليتك</a>
   <div class="stg" data-k="hero">
    <figure class="shot" style="margin:0"><img src="shots/p/hero.webp" width="1600" height="1133" alt="لوحة التحكم في ترينزا" fetchpriority="high"></figure>
@@ -150,18 +150,15 @@ footer{padding:20px max(20px,4vw);font-size:13.5px;color:var(--mut);display:flex
    <li><b>ابدأ بيع</b>طلّع أول فاتورة، وقفّل أول شيفت.</li>
   </ol>
  </section>
- <section class="price" id="price"><h2>سعر واضح</h2>
-  <div>
-   <p><span>كل شهر</span><strong>500 جنيه</strong><span>أقل من 17 جنيه في اليوم</span></p>
-   <p><span>السنة كلها</span><strong>5000 جنيه</strong><span>بدل 6000</span></p>
-  </div>
+ <section class="price" id="price"><h2>جرّب الأول، وبعدين قرر</h2>
+  <p class="ref">14 يوم ببلاش من غير بطاقة. بعدها تختار اشتراك شهري أو سنوي، وللتفاصيل <a href="https://wa.me/201008307823" target="_blank" rel="noopener">كلمنا على الواتساب</a>.</p>
   <p class="ref">مشترك في ترينزا؟ رشّح زميلك: أول ما يدفع أول شهر، ليك شهر هدية وليه شهر هدية.</p>
  </section>
  <section class="faq" id="faq"><h2>أسئلة بتتسأل</h2>
   <details><summary>لو النت قطع؟</summary><p>البيع بيكمل. ترينزا شغال أونلاين وأوفلاين.</p></details>
   <details><summary>عندي برنامج تاني وبياناتي عليه</summary><p>فيه صفحة استيراد بتاخد ملفات إكسل و CSV. جرّبه جنب برنامجك الحالي قبل ما تقرر.</p></details>
   <details><summary>الموظفين هيشوفوا مكسبي؟</summary><p>إنت بتحدد صلاحيات كل موظف، وكل واحد يشوف اللي يخصه بس.</p></details>
-  <details><summary>إيه اللي بيحصل بعد الـ 14 يوم؟</summary><p>لو عجبك، كلمنا على الواتساب نفعّل الاشتراك. لو معجبكش، مش مطلوب منك حاجة.</p></details>
+  <details><summary>إيه اللي بيحصل بعد الـ 14 يوم؟</summary><p>لو عجبك، بتجدد اشتراكك من جوه البرنامج. لو معجبكش، مش مطلوب منك حاجة.</p></details>
   <p class="more">اقرأ كمان: <a href="fatora.html">تسجيل فاتورة الشرا بالصورة</a> · <a href="gard.html">الجرد والعجز بالجنيه</a> · <a href="salahya.html">متابعة الصلاحية</a></p>
  </section>
  <section class="final" id="final">
